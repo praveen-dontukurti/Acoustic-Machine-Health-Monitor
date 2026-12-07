@@ -9,12 +9,12 @@
 // =================================================================
 // 1. CONFIGURATION & CREDENTIALS
 // =================================================================
-const char* ssid     = "PRAVEEN";
-const char* password = "123456789";
+const char* ssid     = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
-// --- TELEGRAM BOT CREDENTIALS ---
-const char* botToken = "8644007929:AAGxO3fRrY-qt9SgF9rLZxC6tcpiKAiLIO0"; 
-const char* chatId   = "-5334692827";
+const char* botToken = "YOUR_TELEGRAM_BOT_TOKEN";
+const char* chatId   = "YOUR_TELEGRAM_CHAT_ID";
+
 // --- I2S HARDWARE PINS (INMP441) ---
 #define I2S_WS   25   // Word Select / L/R Clock (D25)
 #define I2S_SD   32   // Serial Data (D32)
